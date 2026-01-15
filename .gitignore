@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Data files (users should not commit their personal job search data)
+data/
+*.json
+!examples/*.json
+
+# Logs
+*.log
+
+# Node modules (if any)
+node_modules/

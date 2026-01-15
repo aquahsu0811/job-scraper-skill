@@ -1,0 +1,50 @@
+{
+  "searchDate": "2026-01-15",
+  "keywords": ["前端工程師"],
+  "filters": {
+    "location": "台北",
+    "minSalary": null
+  },
+  "results": {
+    "104": [
+      {
+        "title": "前端工程師",
+        "company": "範例科技公司",
+        "location": "台北市內湖區",
+        "salary": "月薪50,000~70,000元",
+        "url": "https://www.104.com.tw/job/xxxxx"
+      },
+      {
+        "title": "React 前端工程師",
+        "company": "範例新創公司",
+        "location": "台北市松山區",
+        "salary": "月薪55,000~85,000元",
+        "url": "https://www.104.com.tw/job/yyyyy"
+      }
+    ],
+    "cakeresume": [
+      {
+        "title": "資深前端工程師",
+        "company": "CakeResume 範例公司",
+        "location": "台北市, 台灣",
+        "salary": "100萬 ~ 150萬 TWD / 年",
+        "url": "https://www.cake.me/companies/example/jobs/zzzzz"
+      }
+    ],
+    "yourator": [
+      {
+        "title": "前端工程師 Frontend Engineer",
+        "company": "Yourator 範例公司",
+        "location": "臺北市",
+        "salary": "NT$ 50,000 - 75,000 (月薪)",
+        "url": "https://www.yourator.co/companies/example/jobs/12345"
+      }
+    ]
+  },
+  "summary": {
+    "104_count": 2,
+    "cakeresume_count": 1,
+    "yourator_count": 1,
+    "total_count": 4
+  }
+}
